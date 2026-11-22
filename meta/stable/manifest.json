@@ -1,6 +1,24 @@
 {
     "schemaVersion": 2,
-    "releases": [
+    "releases":[
+        {
+            "versionName": "2.0.17-2-beta",
+            "versionCode": 202611021,
+            "channel": "beta",
+            "minSdk": 29,
+            "maxSdk": 36,
+            "forceUpdate": false,
+            "minVersionCode": 0,
+            "rolloutPercentage": 100,
+            "apkUrl": "https://www.mediafire.com/file/s8a7teml0rt7yak/Source_App_%25E5%2590%25AF%25E5%258A%25A8%25E5%2599%25A8_2.0.17beta2.apk/file",
+            "apkSha256": "",
+            "changelog": {
+                "zh-CN": "SourceApp - 2.0.17-Beta-2 \n • 修正vpk库挂载 \n • 修正文件管理器action业务断裂，设计瘫肿等问题 \n • 引入新的简易UI界面 \n • 调整tiles \n · Entropy Zero2 版本升级至 2.8.2(upcoming) mapbase版本8.0 \n · 部分ui面板重构，加固ui设计规范 \n · 修正游戏启动时可能导致崩溃的view \n · 更新csso hud 同步csso2.0 并同步csso1.6更新内容 更名为csso-plus（csso1.61）"
+            },
+            "coverUrl": "https://raw.githubusercontent.com/2376780283/SourceApp-update/main/images/Screenshot_20261122_133606.jpg",
+            "publishTime": "2026-11-22T00:00:00Z",
+            "isActive": true
+        },
         {
             "versionName": "2.0.17-1-beta",
             "versionCode": 202609019,
@@ -35,7 +53,7 @@
             },
             "coverUrl": "https://raw.githubusercontent.com/2376780283/SourceApp-update/main/images/Screenshot_20260905_110927.jpg",
             "publishTime": "2026-09-12T00:00:00Z",
-            "isActive": true
+            "isActive": false
         },
         {
             "versionName": "2.0.16-7-beta",
@@ -53,7 +71,7 @@
             },
             "coverUrl": "https://raw.githubusercontent.com/2376780283/SourceApp-update/main/images/Screenshot_20260905_110927.jpg",
             "publishTime": "2026-09-11T00:00:00Z",
-            "isActive": true
+            "isActive": false
         },
         {
             "versionName": "2.0.16-6-beta",
