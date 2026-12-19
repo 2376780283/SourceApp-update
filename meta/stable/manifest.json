@@ -2,6 +2,24 @@
     "schemaVersion": 2,
     "releases":[
         {
+            "versionName": "2.0.17-3-beta",
+            "versionCode": 202611022,
+            "channel": "beta",
+            "minSdk": 29,
+            "maxSdk": 36,
+            "forceUpdate": false,
+            "minVersionCode": 0,
+            "rolloutPercentage": 100,
+            "apkUrl": "https://www.mediafire.com/file/zphb8oh6emhxwxa/Source_App_%25E5%2590%25AF%25E5%258A%25A8%25E5%2599%25A8_2.0.17beta3.apk/file",
+            "apkSha256": "",
+            "changelog": {
+                "zh-CN": "SourceApp - 2.0.17-Beta-3 \n •修正一些ui样式问题 \n · 升级游戏环境配置业务uix \n · 为 hl2 和、box、 ez2添加dxvk渲染器（vulkan1.1+ 有很多渲染问题，所以请慎重使用） \n · 优化vtf工作台功能业务UIX（advanced） \n · 加入mdl模型编译与拆解功能（advanced） \n · 加入mdl查看器（advanced）\n · 加入一个占位page界面，无实际用处"
+            },
+            "coverUrl": "https://raw.githubusercontent.com/2376780283/SourceApp-update/main/images/Screenshot_20261219_181704.jpg",
+            "publishTime": "2026-11-22T00:00:00Z",
+            "isActive": true
+        },
+        {
             "versionName": "2.0.17-2-beta",
             "versionCode": 202611021,
             "channel": "beta",
